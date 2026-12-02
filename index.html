@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <title>Dhruv Shah · Senior Software Engineer</title>
-  <meta name="description" content="Dhruv Shah, Senior Software Engineer in Toronto building backend, platform, and AI systems. Co-founder of AD Tech AI and creator of IRIS, an AI employee for e-commerce customer support." />
-  <meta name="keywords" content="Dhruv Shah, Senior Software Engineer, Backend Engineer, Platform Engineer, AI Engineer, AD Tech AI, IRIS, Toronto" />
+  <meta name="description" content="Dhruv Shah, Senior Software Engineer in Toronto building backend, platform, and AI systems. Co-founder of AD Tech AI Lab, a Toronto lab that measures which AI model gives the accuracy you need at the lowest cost, and creator of IRIS, an AI employee for e-commerce customer support." />
+  <meta name="keywords" content="Dhruv Shah, Senior Software Engineer, Backend Engineer, Platform Engineer, AI Engineer, AD Tech AI Lab, AI model evaluation, RL environments, IRIS, Toronto" />
   <meta name="author" content="Dhruv Shah" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Dhruv Shah · Senior Software Engineer" />
-  <meta property="og:description" content="Backend & AI engineer in Toronto. Co-founder of AD Tech AI, building IRIS, an AI employee for e-commerce customer support." />
+  <meta property="og:description" content="Backend & AI engineer in Toronto. Co-founder of AD Tech AI Lab: AI model evaluation on real work, plus IRIS, an AI employee for e-commerce support." />
   <meta property="og:image" content="./assests/images/imagedhruv.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
 
@@ -49,7 +49,7 @@
   <!-- ===== Hero ===== -->
   <section class="hero" id="home">
     <div class="wrap">
-      <span class="hero-status reveal"><span class="live"></span> Open to senior backend / platform roles</span>
+      <span class="hero-status reveal"><span class="live"></span> Co-Founder, AD Tech AI Lab · open to senior backend / platform roles</span>
 
       <h1 class="reveal">
         Dhruv Shah,<br />
@@ -58,11 +58,12 @@
       </h1>
 
       <p class="hero-lead reveal">
-        Senior Software Engineer with <span class="hl">3+ years</span> shipping production systems
-        across logistics, healthcare, and AI-powered SaaS. Currently engineering at
-        <span class="hl">Bison Transport</span> and co-founding <span class="hl">AD Tech AI</span>,
-        where I build <span class="hl">IRIS</span>, an AI "employee" that runs customer support
-        for e-commerce businesses end to end.
+        Startup co-founder and senior engineer with <span class="hl">3+ years</span> shipping production
+        systems across logistics, healthcare, and AI. I co-founded <span class="hl">AD Tech AI Lab</span>,
+        a Toronto lab that turns real applications into test environments to find the AI model with the
+        accuracy you need at the lowest cost, and I launched <span class="hl">IRIS</span>, a live AI
+        "employee" for e-commerce support. By day I'm a Senior Software Engineer at
+        <span class="hl">Bison Transport</span>.
       </p>
 
       <div class="hero-actions reveal">
@@ -79,7 +80,7 @@
         <div class="stat"><div class="n">3<span>+</span></div><div class="l">years shipping</div></div>
         <div class="stat"><div class="n">3</div><div class="l">industries</div></div>
         <div class="stat"><div class="n">2</div><div class="l">roles in parallel</div></div>
-        <div class="stat"><div class="n">1</div><div class="l">startup co-founded</div></div>
+        <div class="stat"><div class="n">2</div><div class="l">products launched &amp; in build</div></div>
       </div>
     </div>
   </section>
@@ -101,9 +102,12 @@
             At <span class="hl">Bison Transport</span> I modernize legacy PHP/Laravel platforms that move
             freight at scale, including auth migration to Microsoft Entra, Track &amp; Trace integrations,
             observability, and the reliability work that keeps them running. On the side I co-founded
-            <span class="hl">AD Tech AI</span>, where I'm building <span class="hl">IRIS</span> from zero:
-            an AI "employee" that handles e-commerce customer support end to end (orders, refunds,
-            OTP-verified lookups, and escalations) and already resolves the majority of conversations on its own.
+            <span class="hl">AD Tech AI Lab</span> (Toronto, January 2026), where we measure frontier and
+            open-source models on accuracy and cost against a client's own workflows. We build the test
+            environment, write the scenarios, and grade each run on what actually changed in the records.
+            Our first environment is a simulated clinic for healthcare. I also built
+            <span class="hl">IRIS</span>, our live AI "employee" for e-commerce customer support
+            (orders, refunds, OTP-verified lookups, and escalations).
           </p>
           <p>
             I like the seam where pragmatic engineering meets product thinking, with clean architecture when
@@ -118,7 +122,7 @@
           <div class="about-meta">
             <div class="row"><span class="k">location</span><span class="v">Toronto, Canada</span></div>
             <div class="row"><span class="k">focus</span><span class="v">Backend · Platform · AI</span></div>
-            <div class="row"><span class="k">currently</span><span class="v">Bison · AD Tech AI</span></div>
+            <div class="row"><span class="k">currently</span><span class="v">Bison · AD Tech AI Lab</span></div>
             <div class="row"><span class="k">status</span><span class="v"><span class="ok">● open to roles</span></span></div>
           </div>
         </aside>
@@ -138,11 +142,44 @@
 
       <div class="work-list">
 
-        <!-- ── IRIS (flagship) ── -->
+        <!-- ── AD Tech AI Lab: model evaluation (flagship) ── -->
         <article class="case reveal">
           <div class="case-num">01</div>
           <div class="case-body">
-            <span class="case-flag"><span class="badge">Flagship</span> · AD Tech AI</span>
+            <span class="case-flag"><span class="badge">Flagship</span> · AD Tech AI Lab</span>
+            <h3>Finding the best AI model for your work</h3>
+            <span class="role">Co-Founder &amp; Technical Lead · evaluation environments · simulated data · grading</span>
+            <p>
+              Frontier models can differ several times over in price per token, so the cheapest model that
+              is accurate enough is worth finding. We turn a client's apps into an RL-style test environment,
+              write real-world scenarios, run frontier and open-source models through them, and report
+              accuracy, forbidden actions, and <span class="hl" style="color:var(--text)">cost per correct result</span>.
+              Runs are graded on the final state of the records, not on what the model says. Every case has
+              a twin, and escalating counts as a valid answer. The first environment is a simulated clinic:
+              seven connected apps sharing one patient record, a safety gateway that blocks and logs
+              forbidden actions, and synthetic patients with years of history.
+            </p>
+            <div class="case-metrics">
+              <div class="m"><div class="n">7</div><div class="l">connected apps, one patient record</div></div>
+              <div class="m"><div class="n">4,600<span>+</span></div><div class="l">synthetic documents, 15 types</div></div>
+              <div class="m"><div class="n">1,000<span>+</span></div><div class="l">scanned &amp; faxed pages</div></div>
+            </div>
+            <div class="stack">
+              <span>Python</span><span>TypeScript</span><span>Synthetic data</span><span>Evaluation harness</span>
+              <span>LLM benchmarking</span><span>Safety gateway</span>
+            </div>
+          </div>
+          <div class="case-links">
+            <a class="case-link" href="https://adtechai.ca/" target="_blank" rel="noopener">AD Tech AI Lab ↗</a>
+            <span class="case-link" style="opacity:.6;cursor:default">in development</span>
+          </div>
+        </article>
+
+        <!-- ── IRIS ── -->
+        <article class="case reveal">
+          <div class="case-num">02</div>
+          <div class="case-body">
+            <span class="case-flag">AD Tech AI · Live now</span>
             <h3>IRIS, an AI "employee" for e-commerce support</h3>
             <span class="role">Co-Founder &amp; Technical Lead · architecture · AI workflows · full stack</span>
             <p>
@@ -174,7 +211,7 @@
 
         <!-- ── Bison Track & Trace ── -->
         <article class="case reveal">
-          <div class="case-num">02</div>
+          <div class="case-num">03</div>
           <div class="case-body">
             <span class="case-flag">Bison Transport</span>
             <h3>Logistics platform: auth, observability &amp; integrations</h3>
@@ -205,7 +242,7 @@
 
         <!-- ── CareChain ── -->
         <article class="case reveal">
-          <div class="case-num">03</div>
+          <div class="case-num">04</div>
           <div class="case-body">
             <span class="case-flag">CareChain</span>
             <h3>Healthcare platform, full-stack delivery</h3>
@@ -243,14 +280,14 @@
         <div class="exp reveal">
           <div class="exp-when">Jan 2026 – <span class="now">present</span></div>
           <div class="exp-detail">
-            <div class="exp-head"><h3>AD Tech AI Inc. <span class="at">· Co-Founder / Technical Lead</span></h3></div>
-            <p class="exp-role">Building IRIS, an AI employee for e-commerce support</p>
+            <div class="exp-head"><h3>AD Tech AI Inc. <span class="at">· Co-Founder &amp; Technical Lead</span></h3></div>
+            <p class="exp-role">Founder · AD Tech AI Lab (adtechai.ca), Toronto</p>
             <ul>
-              <li>Co-founded an AI startup and architected IRIS, an AI "employee" that autonomously handles e-commerce customer support, now resolving ~78% of conversations without a human.</li>
-              <li>Designed the core architecture: Next.js + TypeScript app, Prisma/PostgreSQL data layer, and Python AI services running an intent-detection → verification → lookup → respond/escalate pipeline.</li>
-              <li>Built a multi-tenant backend serving two entry points from one codebase: a hosted support page and an embeddable chat widget, each scoped to its business's data.</li>
-              <li>Shipped customer flows for order status, refunds, invoices, product availability, and new orders, gating sensitive data behind OTP identity verification.</li>
-              <li>Built an owner dashboard plus a natural-language "ask your business" assistant surfacing orders, conversations, and low-stock alerts.</li>
+              <li><strong>Co-founded and built the technical foundation of an AI research lab</strong> that helps organizations choose the right model: we turn a client's own applications into test environments, write real-world scenarios, and measure frontier and open-source models on accuracy and cost per correct result.</li>
+              <li><strong>Own technical strategy and architecture end to end</strong>, from evaluation methodology to infrastructure, partnering with my co-founder on product direction, positioning, and go-to-market.</li>
+              <li>Designed an evaluation approach that grades final system state rather than model output, pairs every case with a twin, and treats escalation as a valid answer, so results reflect real operational risk rather than benchmark performance.</li>
+              <li>Building the first environment, a simulated healthcare clinic: seven connected applications sharing one patient record, a safety gateway that blocks and logs forbidden actions, and a synthetic dataset of patients with years of history (4,600+ documents across 15 types, 1,000+ scanned and faxed pages).</li>
+              <li><strong>Launched IRIS</strong>, the company's live AI customer-support employee for e-commerce: a multi-tenant platform with OTP-verified access to order data, owner oversight of every conversation, and ~78% of conversations resolved without a human. Built as a hosted support page and embeddable widget over one backend, with an owner dashboard and natural-language "ask your business" assistant.</li>
             </ul>
             <div class="stack">
               <span>Next.js</span><span>TypeScript</span><span>Prisma</span><span>PostgreSQL</span>
@@ -342,7 +379,7 @@
         </div>
         <div class="skill-card reveal">
           <h4><span class="i">✦</span> AI &amp; Auth</h4>
-          <ul><li>OpenAI</li><li>LLM workflows</li><li>RAG / grounding</li><li>Auth0</li><li>Microsoft Entra</li><li>OTP / RBAC</li></ul>
+          <ul><li>OpenAI</li><li>LLM workflows</li><li>Model evaluation</li><li>RL environments</li><li>RAG / grounding</li><li>Auth0</li><li>Microsoft Entra</li><li>OTP / RBAC</li></ul>
         </div>
         <div class="skill-card reveal">
           <h4><span class="i">⌘</span> Practices</h4>
